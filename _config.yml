@@ -1,0 +1,43 @@
+title: "Dr. Krishna Karoo"
+author: "Dr. Krishna Karoo"
+email: "krishna.karoo@gamail.com"
+description: "Academic profile of Dr. Krishna Karoo, Gondwana University Gadchiroli"
+repository: "dipmalaramteke313/academicpages.github.io"
+
+# Social links (add your own as needed)
+twitter_username: ""
+github_username: "dipmalaramteke313"
+
+# Build settings
+markdown: kramdown
+theme: academicpages
+permalink: /:title/
+paginate: 5
+
+# Defaults for collections
+collections:
+  publications:
+    output: true
+    permalink: /publications/:path/
+  teaching:
+    output: true
+    permalink: /teaching/:path/
+  projects:
+    output: true
+    permalink: /projects/:path/
+  pages:
+    output: true
+    permalink: /:path/
+
+# Navigation
+nav:
+  - title: "Home"
+    url: /
+  - title: "Publications"
+    url: /publications/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "Projects"
+    url: /projects/
+  - title: "Contact"
+    url: /contact/
